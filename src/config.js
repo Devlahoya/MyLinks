@@ -31,11 +31,60 @@ export const config = {
   // Browse icons at: https://react-icons.github.io/react-icons/
   links: [
     {
+      id: 9,
+      title: "Mi Sitio Web",
+      url: "https://devlahoya.netlify.app/",
+      icon: "FaGlobe",
+      color: "#10B981",
+    },
+    {
+      id: 5,
+      title: "LinkedIn",
+      url: "https://linkedin.com/in/devlahoya",
+      icon: "FaLinkedinIn",
+      color: "#0A66C2",
+    },
+    {
       id: 1,
       title: "Instagram",
       url: "https://instagram.com/devlahoya",
       icon: "FaInstagram",
       color: "#E1306C",
+    },
+    {
+      id: 12,
+      title: "Snapchat",
+      url: "https://www.snapchat.com/add/devlahoya",
+      icon: "FaSnapchat",
+      color: "#FFFC00",
+    },
+    {
+      id: 10,
+      title: "WhatsApp",
+      url: "https://wa.me/526182343529",
+      icon: "FaWhatsapp",
+      color: "#25D366",
+    },
+    {
+      id: 4,
+      title: "GitHub",
+      url: "https://github.com/devlahoya",
+      icon: "FaGithub",
+      color: "#333333",
+    },
+    {
+      id: 11,
+      title: "Correo electrónico",
+      url: "mailto:devlahoya@gmail.com",
+      icon: "FaEnvelope",
+      color: "#EA4335",
+    },
+    {
+      id: 6,
+      title: "TikTok",
+      url: "https://tiktok.com/@devlahoya",
+      icon: "FaTiktok",
+      color: "#010101",
     },
     // {
     //   id: 2,
@@ -51,27 +100,6 @@ export const config = {
     //   icon: "FaYoutube",
     //   color: "#FF0000",
     // },
-    {
-      id: 4,
-      title: "GitHub",
-      url: "https://github.com/devlahoya",
-      icon: "FaGithub",
-      color: "#333333",
-    },
-    {
-      id: 5,
-      title: "LinkedIn",
-      url: "https://linkedin.com/in/devlahoya",
-      icon: "FaLinkedinIn",
-      color: "#0A66C2",
-    },
-    {
-      id: 6,
-      title: "TikTok",
-      url: "https://tiktok.com/@devlahoya",
-      icon: "FaTiktok",
-      color: "#010101",
-    },
     // {
     //   id: 7,
     //   title: "Twitch",
@@ -86,27 +114,6 @@ export const config = {
     //   icon: "FaDiscord",
     //   color: "#5865F2",
     // },
-    {
-      id: 11,
-      title: "Correo electrónico",
-      url: "mailto:devlahoya@gmail.com",
-      icon: "FaEnvelope",
-      color: "#EA4335",
-    },
-    {
-      id: 10,
-      title: "WhatsApp",
-      url: "https://wa.me/526182343529",
-      icon: "FaWhatsapp",
-      color: "#25D366",
-    },
-    {
-      id: 9,
-      title: "Mi Sitio Web",
-      url: "https://devlahoya.netlify.app/",
-      icon: "FaGlobe",
-      color: "#10B981",
-    },
   ],
 
   // --- Footer ---

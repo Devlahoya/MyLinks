@@ -23,6 +23,7 @@ import {
   FaSpotify,
   FaWhatsapp,
   FaEnvelope,
+  FaSnapchat,
   FaLink,
   FaChevronRight,
 } from 'react-icons/fa6'
@@ -44,6 +45,7 @@ export const iconMap = {
   FaSpotify,
   FaWhatsapp,
   FaEnvelope,
+  FaSnapchat,
   // Add new icons here: SiBluesky,
 
   // UI icons (used internally)
