@@ -52,13 +52,6 @@ export const config = {
       color: "#E1306C",
     },
     {
-      id: 12,
-      title: "Snapchat",
-      url: "https://www.snapchat.com/add/devlahoya",
-      icon: "FaSnapchat",
-      color: "#FFFC00",
-    },
-    {
       id: 10,
       title: "WhatsApp",
       url: "https://wa.me/526182343529",
